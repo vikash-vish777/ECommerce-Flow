@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <div className="space-y-16">
       {/* Hero */}
-      <section className="relative bg-gradient-to-br from-primary/10 via-primary/5 to-background py-20 px-4">
+      <section className="relative from-primary/10 via-primary/5 to-background py-20 px-4 bg-[transparent]">
         <div className="max-w-7xl mx-auto">
           <div className="max-w-2xl">
             <Badge className="mb-4 bg-primary/10 text-primary border-primary/20 hover:bg-primary/15">
@@ -43,7 +43,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Trust badges */}
       <section className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -64,7 +63,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-
       {/* Categories */}
       <section className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between mb-6">
@@ -104,7 +102,6 @@ export default function Home() {
           </div>
         )}
       </section>
-
       {/* Featured Products */}
       <section className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between mb-6">
@@ -133,7 +130,6 @@ export default function Home() {
           </div>
         )}
       </section>
-
       {/* CTA Banner */}
       <section className="bg-primary text-primary-foreground">
         <div className="max-w-7xl mx-auto px-4 py-14 text-center">
